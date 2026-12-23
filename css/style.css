@@ -64,3 +64,34 @@ header.header {
     }
   }
 }
+
+main.main {
+  width: 100%;
+  padding: 1rem;
+  .container {
+    width: 100%;
+    background-image: url(../images/biriyani.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    .heading-1 {
+      font-size: 3rem;
+      color: #faf9f6;
+      text-shadow: 1px 1px 1px #252525;
+      .logo-fire-color {
+        color: #ff8c00;
+      }
+    }
+    .description {
+      color: #faf9f6;
+      text-shadow: 1px 1px 1px #252525;
+      font-size: 1rem;
+    }
+  }
+}
