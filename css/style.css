@@ -1,5 +1,14 @@
+/* Roboto font family */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/* Roboto font family */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
+  font-family: Roboto, sans-serif;
+  line-height: 1.5;
 }
